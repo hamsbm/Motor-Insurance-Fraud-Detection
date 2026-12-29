@@ -205,8 +205,6 @@ No confidential company information, personal customer data, or actual insurance
 
 Developed during my training at SALAMA Cooperative Insurance Company, focusing on the application of Artificial Intelligence and Machine Learning in motor insurance fraud detection.
 
-## Developer
 
-**Hams Bin Mahfouz**
 
 Data Science | Artificial Intelligence | Machine Learning
